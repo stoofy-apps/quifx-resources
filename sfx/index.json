@@ -1,0 +1,61 @@
+{
+  "categories": [
+    {
+      "id": "stoofy",
+      "name": "Stoofy"
+    },
+    {
+      "id": "whoosh",
+      "name": "Whoosh"
+    },
+    {
+      "id": "impact",
+      "name": "Impact"
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch"
+    },
+    {
+      "id": "riser",
+      "name": "Riser"
+    }
+  ],
+  "items": [
+    {
+      "id": "s_whoosh",
+      "name": "S-Whoosh",
+      "category": "stoofy",
+      "file": "sfx/stoofy/s_whoosh.mp3",
+      "duration": 1
+    },
+    {
+      "id": "s_fast_whoosh",
+      "name": "S-Fast Whoosh",
+      "category": "stoofy",
+      "file": "sfx/stoofy/s_fast_whoosh.mp3",
+      "duration": 1
+    },
+    {
+      "id": "s_deep_hit",
+      "name": "S-Deep Hit",
+      "category": "stoofy",
+      "file": "sfx/stoofy/s_deep_hit.mp3",
+      "duration": 2
+    },
+    {
+      "id": "s_glitch_pop",
+      "name": "S-Glitch Pop",
+      "category": "stoofy",
+      "file": "sfx/stoofy/s_glitch_pop.mp3",
+      "duration": 1
+    },
+    {
+      "id": "s_riser",
+      "name": "S-Riser",
+      "category": "stoofy",
+      "file": "sfx/stoofy/s_riser.mp3",
+      "duration": 3
+    }
+  ]
+}
